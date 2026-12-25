@@ -1,7 +1,7 @@
 {
- "key": "9020f846",
- "stars": 13,
- "contributions": 810,
+ "key": "ec955b42",
+ "stars": 14,
+ "contributions": 811,
  "repos": 5,
  "followers": 1,
  "languages": [
@@ -116,7 +116,7 @@
     "today": false
    },
    {
-    "c": 1,
+    "c": 2,
     "day": 25,
     "today": true
    },
@@ -133,7 +133,7 @@
    "url": "https://github.com/mr-Vestr/plugins",
    "text": "Мои плагины для exteraGram / AyuGram / exteraless | My plugins for exteraGram / AyuGram / exteraless",
    "fork": false,
-   "stars": 13,
+   "stars": 14,
    "language": "Python",
    "topics": [
     "ayugram",
@@ -166,7 +166,7 @@
    "url": "https://github.com/shareui/packit-source",
    "text": "Multifunctional catalog of exteraGram resources.",
    "fork": false,
-   "stars": 81,
+   "stars": 80,
    "language": "Python",
    "topics": []
   },
@@ -175,7 +175,7 @@
    "url": "https://github.com/amurcanov/tg-ws-proxy-android",
    "text": "Android-форк популярного приложения Flowseal - tg-ws-proxy - локальный прокси-сервер MTProto с проксированием CF или без для частичного обхода проблем загрузки Telegram",
    "fork": true,
-   "stars": 2683,
+   "stars": 2684,
    "language": "Kotlin",
    "topics": [
     "bol-van",
@@ -197,7 +197,7 @@
    "url": "https://github.com/mr-Vestr/plugins",
    "text": "Мои плагины для exteraGram / AyuGram / exteraless | My plugins for exteraGram / AyuGram / exteraless",
    "fork": false,
-   "stars": 13,
+   "stars": 14,
    "language": "Python",
    "topics": [
     "ayugram",
