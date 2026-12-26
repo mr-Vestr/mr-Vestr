@@ -1,7 +1,7 @@
 {
- "key": "c31a687c",
+ "key": "13d48b03",
  "stars": 14,
- "contributions": 828,
+ "contributions": 833,
  "repos": 5,
  "followers": 1,
  "languages": [
@@ -121,7 +121,7 @@
     "today": false
    },
    {
-    "c": 2,
+    "c": 7,
     "day": 26,
     "today": true
    }
@@ -179,7 +179,7 @@
    "url": "https://github.com/amurcanov/tg-ws-proxy-android",
    "text": "Android-форк популярного приложения Flowseal - tg-ws-proxy - локальный прокси-сервер MTProto с проксированием CF или без для частичного обхода проблем загрузки Telegram",
    "fork": true,
-   "stars": 2684,
+   "stars": 2683,
    "language": "Kotlin",
    "topics": [
     "bol-van",
