@@ -1,7 +1,7 @@
 {
- "key": "c4d9c306",
- "stars": 14,
- "contributions": 862,
+ "key": "6071722",
+ "stars": 15,
+ "contributions": 865,
  "repos": 5,
  "followers": 1,
  "languages": [
@@ -101,7 +101,7 @@
     "today": false
    },
    {
-    "c": 1,
+    "c": 4,
     "day": 29,
     "today": true
    },
@@ -121,7 +121,7 @@
    "url": "https://github.com/mr-Vestr/plugins",
    "text": "Мои плагины для exteraGram / AyuGram / exteraless | My plugins for exteraGram / AyuGram / exteraless",
    "fork": false,
-   "stars": 14,
+   "stars": 15,
    "language": "Python",
    "topics": [
     "ayugram",
@@ -185,7 +185,7 @@
    "url": "https://github.com/mr-Vestr/plugins",
    "text": "Мои плагины для exteraGram / AyuGram / exteraless | My plugins for exteraGram / AyuGram / exteraless",
    "fork": false,
-   "stars": 14,
+   "stars": 15,
    "language": "Python",
    "topics": [
     "ayugram",
